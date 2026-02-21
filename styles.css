@@ -1,0 +1,179 @@
+/* Google Fonts'tan 'Merriweather' ve 'Roboto' fontlarını içe aktar */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+/* Genel sayfa gövdesi ve container stilleri */
+body {
+    margin: 0;
+    font-family: 'Merriweather', serif; /* Sayfa genelinde 'Merriweather' fontunu kullan */
+    background-color: #f7f7f7; /* Açık gri bir arka plan rengi */
+    color: #333; /* Genel metin rengi */
+    line-height: 1.6; /* Satır yüksekliği */
+}
+
+.container {
+    max-width: 1200px; /* İçeriğin maksimum genişliği */
+    margin: 0 auto; /* İçeriği ortala */
+    padding: 0 20px; /* Kenar boşlukları */
+}
+
+/* Üst gezinme (navigation) çubuğu */
+.topnav {
+    background-color: #fff; /* Beyaz arka plan */
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0; /* Alt kenarlık */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Hafif bir gölge */
+    position: sticky; /* Sayfa kaydırıldığında üstte sabit kalır */
+    top: 0;
+    z-index: 1000;
+}
+
+.topnav ul {
+    list-style: none; /* Liste işaretlerini kaldır */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Flexbox ile yatayda hizala */
+    justify-content: center; /* Ortala */
+    gap: 50px; /* Bağlantılar arası boşluk */
+}
+
+.topnav a {
+    text-decoration: none; /* Alt çizgiyi kaldır */
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    transition: color 0.3s ease; /* Renk değişimine animasyon ekle */
+    font-family: 'Roboto', sans-serif; /* 'Roboto' fontu kullan */
+}
+
+.topnav a:hover {
+    color: #007bff; /* Üzerine gelince mavi renk */
+}
+
+/* Ana içerik bölümü */
+.content-section {
+    display: flex;
+    align-items: flex-start; /* Öğeleri dikeyde yukarıda hizala */
+    gap: 50px;
+    padding: 50px 0;
+}
+
+.left-image img {
+    width: 400px;
+    height: auto;
+    display: block;
+    border-radius: 10px; /* Köşeleri yuvarlat */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15); /* Gölgelendirme */
+}
+
+.right-text {
+    flex: 1; /* Kalan alanı doldur */
+}
+
+.right-text h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 48px;
+    color: #2c3e50; /* Koyu arduvaz grisi */
+    margin-bottom: 20px;
+}
+
+.right-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Alıntı kutusu */
+.quote-box {
+    background-color: #e9ecef; /* Açık gri arka plan */
+    padding: 30px;
+    margin: 40px 0;
+    border-left: 5px solid #007bff; /* Sol kenarlık (vurgu) */
+    border-radius: 5px;
+}
+
+.quote {
+    font-family: 'Merriweather', serif;
+    font-size: 20px;
+    font-style: italic; /* İtalik stil */
+    color: #343a40;
+}
+
+.source {
+    display: block;
+    margin-top: 10px;
+    font-style: normal;
+    font-weight: 700;
+    text-align: right; /* Sağa hizala */
+}
+
+/* Alt bilgi (footer) */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    background-color: #343a40; /* Koyu gri arka plan */
+    color: #fff; /* Beyaz metin */
+}
+
+.author {
+    font-size: 24px;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* BİLGİ (INFO) SAYFASI */
+.info-container {
+    padding: 50px 20px;
+}
+
+.info-box {
+    background-color: #fff;
+    padding: 40px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Daha yumuşak bir gölge */
+}
+
+.info-box h2 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 36px;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-text {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: justify; /* İki yana yasla */
+}
+
+/* KİTAPLAR (BOOKS) SAYFASI */
+.books-section {
+    width: 100%;
+    max-width: 800px;
+    margin: 70px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.books-section h1 {
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 36px;
+    text-align: center;
+}
+
+.books-section ul {
+    padding-left: 20px;
+    list-style-type: square; /* Liste işaretini kare yap */
+}
+
+.books-section ul li {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #333;
+}
